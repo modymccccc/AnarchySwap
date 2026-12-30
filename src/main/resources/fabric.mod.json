@@ -1,0 +1,22 @@
+
+{
+  "schemaVersion": 1,
+  "id": "giftswap",
+  "version": "1.0.0",
+  "name": "AnarchySwap",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "pl.giftswap.GiftSwapClient"
+    ]
+  },
+  "mixins": [
+    "giftswap.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.16.10",
+    "minecraft": "1.21.4",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
